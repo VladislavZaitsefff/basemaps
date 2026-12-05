@@ -61,7 +61,7 @@
       font-weight: 600;
     }
 
-    .info .desc {
+    .info .about {
       margin-top: 2px;
     }
   </style>
@@ -105,21 +105,21 @@
       map.on('style.load', () => {
         const style = map.getStyle() || {};
         const name = style.name || '';
-        const description = (style.metadata && style.metadata.description) || '';
+        const about = (style.metadata && style.metadata.about) || '';
         const el = infos[id];
         el.innerHTML = '';
-        if (!name && !description) return;
+        if (!name && !about) return;
         if (name) {
           const nameEl = document.createElement('div');
           nameEl.className = 'name';
           nameEl.textContent = name;
           el.appendChild(nameEl);
         }
-        if (description) {
-          const descEl = document.createElement('div');
-          descEl.className = 'desc';
-          descEl.textContent = description;
-          el.appendChild(descEl);
+        if (about) {
+          const aboutEl = document.createElement('div');
+          aboutEl.className = 'about';
+          aboutEl.textContent = about;
+          el.appendChild(aboutEl);
         }
       });
       map.on('move', () => {
