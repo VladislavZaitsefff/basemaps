@@ -1,9 +1,10 @@
 {
   "version": 8,
-  "name": "Zaitsev-Transport",
+  "name": "zaitsev-transport",
   "metadata": {
-    "maputnik:renderer": "mbgljs",
-    "description": "OSM-based transport map style.",
+    "author":"zalesartbel",
+    "about":"картографический стиль для визуализации транспортных сетей и инфраструктуры общественного транспорта. предназначен для визуализации транспортной инфраструктуры, общественного транспорта.",
+    "maputnik:renderer":"mbgljs",
     "attribution": "© OpenStreetMap contributors © OpenMapTiles"
   },
   "sources": {
